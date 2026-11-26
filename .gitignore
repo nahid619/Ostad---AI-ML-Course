@@ -1,0 +1,9 @@
+.myenv/
+myenv/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+git_update.bat
